@@ -35,6 +35,9 @@ PRODUCT_PACKAGES += \
     init.m33x.rc \
     init.m33x.unify.rc
 
+# Installer
+TARGET_ANDROID_INFO_EXTRA_FILE := device/samsung/m33x/configs/installer/android-info-extra.txt
+
 # NFC - Configuration
 PRODUCT_PACKAGES += \
     libnfc-nci.conf \
